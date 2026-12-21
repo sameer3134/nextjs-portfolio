@@ -9,39 +9,39 @@ export const AboutSection = ({ sectionsRef }) => {
 
   const focusAreas = [
     {
-      title: "AI Engineering & RAG",
+      title: "AI Agents & RAG",
       icon: Brain,
       color: "from-purple-500 to-indigo-500",
-      description: "Designing enterprise-grade Retrieval-Augmented Generation (RAG) pipelines, focusing on vector database optimization, chunking strategies, and low-latency retrieval.",
-      details: ["LangChain & LangSmith", "Vector search & ChromaDB", "Self-correcting state machines"]
+      description: "RAG pipelines that check their own retrieval before answering, Graph RAG for connected data, and assistants that take real actions in Slack, Jira and GitHub through MCP.",
+      details: ["LangGraph & LangChain", "Graph & vector RAG", "MCP integrations"]
     },
     {
-      title: "High-Scale Microservices",
+      title: "Cloud & Backend",
       icon: Server,
       color: "from-blue-500 to-cyan-500",
-      description: "Utilizing Apache Kafka for high-throughput real-time data streams and Redis to optimize system performance, manage session states, and handle high-volume traffic.",
-      details: ["Apache Kafka event streams", "Redis caching & pub-sub", "Decoupled architectures"]
+      description: "FastAPI services in Docker on AWS ECS, serverless pieces on Lambda and Amplify, Redis for caching, and file Q&A with Bedrock AgentCore and S3.",
+      details: ["AWS ECS, Lambda, S3", "Bedrock AgentCore", "Docker & Redis"]
     },
     {
-      title: "LLD & Networking",
-      icon: Network,
+      title: "Frontend",
+      icon: Code,
       color: "from-green-500 to-emerald-500",
-      description: "Hands-on experience with low-level systems in C, custom packet sniffing, and network socket programming. Deep understanding of OSI, TCP/IP, and packet analysis.",
-      details: ["Socket programming in C", "Custom packet sniffing", "Low-latency systems"]
+      description: "Turning Figma designs into responsive React and Next.js apps with Tailwind, plus payment flows with Razorpay that real customers use.",
+      details: ["React & Next.js", "Tailwind CSS", "Payments"]
     },
     {
-      title: "LLM Ops & Reliability",
+      title: "Testing & Observability",
       icon: Activity,
       color: "from-pink-500 to-rose-500",
-      description: "Establishing reliable, cost-optimized AI infrastructure using Golden Datasets for evaluation and workflow tracking via LangSmith.",
-      details: ["Golden Datasets eval", "LangSmith flow tracking", "Reliable LLM pipelines"]
+      description: "Tests that run in CI on every push, tracing LLM calls with Arize Phoenix, evaluating RAG answers with Ragas, and monitoring with CloudWatch.",
+      details: ["Pytest & Vitest", "Arize Phoenix & Ragas", "GitHub Actions CI"]
     },
     {
-      title: "Advanced DSA",
-      icon: Code,
+      title: "DSA & Networking",
+      icon: Network,
       color: "from-orange-500 to-amber-500",
-      description: "Actively practicing advanced data structures and algorithms, specializing in sliding window techniques, trees, graphs, and dynamic programming.",
-      details: ["Sliding Window", "Trees & Graphs", "Dynamic Programming"]
+      description: "350+ LeetCode problems solved. In college I also wrote a packet sniffer in C with raw sockets.",
+      details: ["350+ LeetCode", "Trees, graphs, DP", "Socket programming in C"]
     }
   ];
 
@@ -49,16 +49,16 @@ export const AboutSection = ({ sectionsRef }) => {
     {
       role: "Software Engineer",
       company: "Truedax Studio",
-      period: "October 2024 – Present",
-      description: "Specializing in full-stack development, cloud-hosted systems on AWS, and production-ready AI engineering. Building high-scale architectures with Kafka and Redis, and deploying self-correcting RAG pipelines using LangGraph and LangChain.",
-      skills: ["AWS", "Kafka", "Redis", "LangChain", "LangGraph", "Next.JS", "React", "FastAPI"]
+      period: "October 2025 – Present",
+      description: "Built an AI chat assistant (Next.js, FastAPI) that uses MCP to take actions across Slack, Jira, Gmail and GitHub, plus file Q&A where Bedrock AgentCore keeps uploads in S3 and answers in isolated microVMs, with Mem0 for per-user memory. Services run in Docker on an ECS cluster with Redis and MySQL. Also built Graph RAG pipelines with LangChain, and serverless email workflows on Lambda and Amplify shipped through GitHub Actions.",
+      skills: ["Next.js", "FastAPI", "MCP", "LangChain", "Bedrock AgentCore", "Mem0", "AWS ECS", "Docker", "Redis", "MySQL"]
     },
     {
-      role: "Software Developer",
+      role: "Software Engineer",
       company: "Reshita",
-      period: "February 2024 – October 2024",
-      description: "Developed and optimized user interfaces using ReactJS, Redux, and TailwindCSS for large-scale projects. Integrated Razorpay subscription payments and WhatsApp confirmation APIs to reduce checkout failures by 40% and increase engagement.",
-      skills: ["React.js", "Redux", "Tailwind CSS", "Razorpay API", "WhatsApp Integration"]
+      period: "February 2024 – August 2025",
+      description: "Built the frontend for 3+ web apps with React, Next.js, Redux and Tailwind, including a clinic management system with Razorpay billing and WhatsApp appointment confirmations. Razorpay subscriptions cut checkout failures by 40%.",
+      skills: ["React", "Next.js", "Redux", "Tailwind CSS", "Razorpay", "WhatsApp API"]
     }
   ];
 
@@ -80,13 +80,13 @@ export const AboutSection = ({ sectionsRef }) => {
             </h2>
             <div className={`space-y-6 text-lg ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
               <p className="leading-relaxed">
-                Hi Everyone, my name is <strong className={darkMode ? "text-white" : "text-gray-950"}>Mohd Sameer</strong> from Bangalore, India.
+                I&apos;m <strong className={darkMode ? "text-white" : "text-gray-950"}>Mohd Sameer</strong>, a software engineer based in Bangalore.
               </p>
               <p className="leading-relaxed">
-                I am a professional software developer specializing in full-stack development, cloud-hosted systems, and AI engineering. I enjoy building end-to-end, optimized systems that couple low-level system design with state-of-the-art AI orchestration.
+                I&apos;ve spent about three years building web apps, mostly with React and Next.js. These days most of my work is on the AI side: RAG pipelines, LangGraph agents, and assistants that connect to tools like Slack, Jira and GitHub.
               </p>
               <p className="leading-relaxed">
-                Whether implementing real-time event streaming using Apache Kafka, optimizing cache performance using Redis, writing low-level socket applications in C, or designing robust multi-tenant RAG pipelines on AWS, my focus is always on high performance, reliability, and security.
+                I like owning a feature end to end, from the UI down to the API and the deploy on AWS, and I care about it being tested and actually working in production.
               </p>
             </div>
 
@@ -173,7 +173,7 @@ export const AboutSection = ({ sectionsRef }) => {
               {activeTab === "focus" && (
                 <div className="space-y-6">
                   <h3 className={`text-2xl font-bold mb-4 ${darkMode ? 'text-white' : 'text-gray-900'}`}>
-                    Key Focus Areas & Research
+                    What I Work On
                   </h3>
                   <div className="grid sm:grid-cols-1 gap-6 max-h-[520px] overflow-y-auto pr-2">
                     {focusAreas.map((area, index) => {

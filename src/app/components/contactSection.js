@@ -1,4 +1,4 @@
-import { ArrowRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
 import { useDarkMode } from "./context/context";
 
 export const ContactSection = ({ sectionsRef }) => {
@@ -15,7 +15,7 @@ export const ContactSection = ({ sectionsRef }) => {
         </h2>
         
         <p className={`text-xl mb-12 ${darkMode?"text-white":"text-gray-700"}`}>
-          Ready to bring your ideas to life? {"Let's"} create something extraordinary together.
+          Hiring, or have a project in mind? Send me an email.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-12">
@@ -33,12 +33,11 @@ export const ContactSection = ({ sectionsRef }) => {
         <div className="flex justify-center space-x-8">
           {[
             { icon: Github,  color: "hover:text-gray-900 dark:hover:text-white", link:"https://github.com/sameer3134" },
-            { icon: Linkedin,  color: "hover:text-blue-500", link:"https://www.linkedin.com/in/mohdsameer3134/" },
-            { icon: Instagram,  color: "hover:text-red-500" ,link:"http://instagram.com/sameer_.3134"}
+            { icon: Linkedin,  color: "hover:text-blue-500", link:"https://www.linkedin.com/in/mohd-sameer-11a116223/" }
           ].map((social, index) => (
             <a
               key={index}
-              href={social.link} target="_blank"
+              href={social.link} target="_blank" rel="noopener noreferrer"
               className={`p-4 rounded-full text-gray-600 dark:text-gray-400 ${social.color} transition-all duration-300 hover:scale-110 hover:shadow-xl ${
                 darkMode ? 'bg-gray-800' : 'bg-gray-100'
               }`}

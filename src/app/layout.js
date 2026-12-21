@@ -11,9 +11,21 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description = "Mohd Sameer, software engineer in Bangalore. I build React / Next.js apps and AI systems: LangGraph agents, RAG pipelines and MCP assistants on AWS.";
+
 export const metadata = {
+  metadataBase: new URL("https://sameer3134-portfolio-nextjs.vercel.app"),
   title: "Mohd Sameer | Full-Stack, Cloud & AI Engineer",
-  description: "Portfolio of Mohd Sameer, a professional software developer specializing in full-stack development, cloud-hosted systems on AWS, high-scale architectures, and production-ready AI infrastructure.",
+  description,
+  icons: { icon: "/assets/profile.jpg" },
+  openGraph: {
+    title: "Mohd Sameer | Full-Stack, Cloud & AI Engineer",
+    description,
+    url: "/",
+    type: "website",
+    images: [{ url: "/assets/profile.jpg", alt: "Mohd Sameer" }],
+  },
+  twitter: { card: "summary", images: ["/assets/profile.jpg"] },
 };
 
 export default function RootLayout({ children }) {

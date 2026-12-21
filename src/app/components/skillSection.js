@@ -8,19 +8,12 @@ export const SkillsSection = ({ sectionsRef, activeSection }) => {
   
   const skillCategories = [
     {
-      title: "Frontend & Fullstack",
+      title: "Frontend",
       icon: Code,
       color: "text-blue-500 dark:text-blue-400",
       borderColor: "group-hover:border-blue-500/30",
       bgGradient: "from-blue-500/5 to-indigo-500/5",
-      skills: [
-        { name: "React / React Native", level: 95 },
-        { name: "TypeScript", level: 90 },
-        { name: "Next.js", level: 90 },
-        { name: "JavaScript", level: 95 },
-        { name: "Tailwind CSS", level: 95 },
-        { name: "Redux & State Management", level: 85 }
-      ]
+      skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Redux", "Figma to code"]
     },
     {
       title: "Backend & Cloud",
@@ -28,28 +21,15 @@ export const SkillsSection = ({ sectionsRef, activeSection }) => {
       color: "text-orange-500 dark:text-orange-400",
       borderColor: "group-hover:border-orange-500/30",
       bgGradient: "from-orange-500/5 to-red-500/5",
-      skills: [
-        { name: "FastAPI", level: 90 },
-        { name: "Java", level: 85 },
-        { name: "AWS Cloud Services", level: 80 },
-        { name: "Redis Caching", level: 85 },
-        { name: "Apache Kafka Streaming", level: 80 },
-        { name: "Node.js & Express", level: 80 }
-      ]
+      skills: ["FastAPI", "Node.js", "Python", "MySQL", "MongoDB", "Redis", "AWS (ECS, Lambda, S3, Amplify, CloudWatch)", "Docker", "GitHub Actions"]
     },
     {
-      title: "AI, LLD & Systems",
+      title: "AI",
       icon: Brain,
       color: "text-purple-500 dark:text-purple-400",
       borderColor: "group-hover:border-purple-500/30",
       bgGradient: "from-purple-500/5 to-pink-500/5",
-      skills: [
-        { name: "C (Socket Programming)", level: 85 },
-        { name: "LangChain & LangGraph", level: 90 },
-        { name: "LangSmith & LLMOps", level: 85 },
-        { name: "Vector Databases (ChromaDB)", level: 85 },
-        { name: "RAG Evaluation (Ragas / Phoenix)", level: 80 }
-      ]
+      skills: ["LangGraph", "LangChain", "RAG (Graph & vector)", "MCP", "Bedrock AgentCore", "Mem0", "OpenAI API", "ChromaDB", "Arize Phoenix", "Ragas"]
     }
   ];
 
@@ -67,7 +47,7 @@ export const SkillsSection = ({ sectionsRef, activeSection }) => {
             </span>
           </h2>
           <p className={`mt-4 text-lg max-w-2xl mx-auto ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-            A structured breakdown of my core technical stack, spanning client experiences, distributed backend systems, and AI models.
+            The tools I use day to day at work and in my own projects.
           </p>
         </div>
 
@@ -95,31 +75,18 @@ export const SkillsSection = ({ sectionsRef, activeSection }) => {
                 </div>
 
                 {/* Skills List */}
-                <div className="space-y-6">
-                  {category.skills.map((skill, sIdx) => (
-                    <div key={sIdx} className="space-y-2">
-                      <div className="flex justify-between items-center text-sm font-semibold">
-                        <span className={darkMode ? 'text-gray-300' : 'text-gray-700'}>
-                          {skill.name}
-                        </span>
-                        <span className="bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent">
-                          {skill.level}%
-                        </span>
-                      </div>
-                      
-                      {/* Custom progress bar */}
-                      <div className={`h-2.5 rounded-full overflow-hidden ${
-                        darkMode ? 'bg-gray-800' : 'bg-gray-200'
-                      }`}>
-                        <div 
-                          className="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full transition-transform duration-1000 ease-out origin-left group-hover:scale-x-105"
-                          style={{ 
-                            width: `${skill.level}%`,
-                            transformOrigin: 'left'
-                          }}
-                        ></div>
-                      </div>
-                    </div>
+                <div className="flex flex-wrap gap-2.5">
+                  {category.skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className={`px-3.5 py-2 text-sm font-medium rounded-full border ${
+                        darkMode
+                          ? 'bg-gray-800 border-gray-700 text-gray-200'
+                          : 'bg-white border-gray-200 text-gray-700'
+                      }`}
+                    >
+                      {skill}
+                    </span>
                   ))}
                 </div>
               </div>

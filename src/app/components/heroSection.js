@@ -7,7 +7,7 @@ import Image from 'next/image';
 export const HeroSection = ({ sectionsRef }) => {
   const { darkMode } = useDarkMode();
 
-  const techStack = ['FastAPI', 'React', 'Next.JS', 'AWS', 'Docker', 'Kafka', 'Redis', 'LangChain', 'LangGraph'];
+  const techStack = ['React', 'Next.js', 'TypeScript', 'FastAPI', 'LangGraph', 'LangChain', 'AWS', 'Docker', 'Redis'];
 
   return (
     <section
@@ -76,14 +76,14 @@ export const HeroSection = ({ sectionsRef }) => {
 
         {/* Bio */}
         <p className={`text-base md:text-lg leading-relaxed mb-10 max-w-2xl ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
-          I build high-scale systems, production-grade AI pipelines, and beautiful full-stack applications —
-          from Kafka event streams to self-correcting RAG agents on AWS.
+          I build web apps and AI systems: React and Next.js on the front, FastAPI and LangGraph
+          behind it, and AI assistants that actually get work done, deployed on AWS.
         </p>
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 mb-14">
           <a
-            href="https://drive.google.com/file/d/1gezFBkCGtFxuVFAiGTj0F_FsD_4tY4tq/view"
+            href="/Mohd_Sameer_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full font-bold text-white bg-gradient-to-r from-purple-600 to-pink-600 shadow-lg shadow-purple-500/30 hover:shadow-purple-500/50 hover:scale-105 transition-all duration-300"
